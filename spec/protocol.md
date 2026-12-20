@@ -16,10 +16,10 @@ Each line is separated by `\n\r`
 - Always exists
 - Contains an operation from the following table
 | Operation | Tag | Description | Response |
-|:----------|:---:|:-----------:|---------:|
+| --- | --- | --- | --- |
 | Identify | IDN | Broadcast to check for nearby networks | NET |
 | Join | JON | Joins a network | ASS |
-| Ping | PIG | Check to see if all members still are connected | ACK |
+| Ping | PIG | Check to see if all members are still connected | ACK |
 | Request | REQ | Requests a file inside the network | RES |
 | External Request | XRQ | External request for a file | RES |
 | Network response | NET | Just a response with an identifier for the network | - |
